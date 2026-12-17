@@ -1,5 +1,5 @@
 {% set name = "modal-client" %}
-{% set version = "1.7.0" %}
+{% set version = "1.7.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/m/modal/modal-{{ version }}.tar.gz
-  sha256: 32f9ebb3b55ff10fca694dc10c5ebebbc83c2cac85248f6042f3987997762e66
+  sha256: 2d696c92fba64c2fc4becc3bd22a7dcd984751723d1dc3574d81e1b46298856d
 
 build:
   entry_points:
